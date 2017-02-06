@@ -34,7 +34,7 @@ Admin of the website will have all the management access.
 * Logout
 
 
-**# Technology:**
+# Technology
 
 * Front-end: ASP.NET/ C#
 * Back-end: SQL Server 2012
