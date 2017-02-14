@@ -1,10 +1,8 @@
-# **MyTracker**
-
-# User
+# **Overview of MyTracker's Features**
 
 Website allows organizer to register their profile, and store upcoming event details into the database. It will help organizer to keep track of his/her events. Since it is an online system, access to the system will always be available to the organizer. Managing events will be much simpler with the easy navigation system and simple GUI, so the user with very little technical knowledge will also be able to use the system.
 
-## Features:
+## Proposed Features:
 
 * Register/login to the system
 * Edit/delete profile
