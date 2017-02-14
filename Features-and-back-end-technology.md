@@ -1,4 +1,4 @@
-# **Overview of MyTracker's Features**
+# **Overview of MyTracker's Features for Non-Admin Users**
 
 Website allows organizer to register their profile, and store upcoming event details into the database. It will help organizer to keep track of his/her events. Since it is an online system, access to the system will always be available to the organizer. Managing events will be much simpler with the easy navigation system and simple GUI, so the user with very little technical knowledge will also be able to use the system.
 
@@ -15,11 +15,11 @@ Website allows organizer to register their profile, and store upcoming event det
 * Notification before event due
 * Logout
 
-# Admin
+# **Overview of MyTracker's Features for Admin Users**
 
 Admin of the website will have all the management access.
 
-## Features
+## Proposed Features
 
 * Login to the system
 * Change password
